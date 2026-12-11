@@ -125,8 +125,18 @@ http://192.168.1.1:4022/rtp/239.3.1.119:3006
 http://192.168.1.1:4022/rtp/239.3.1.27:2000
 #EXTINF:-1 tvg-id="34" tvg-name="深圳卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shenzhen.png" group-title="卫视;4K",深圳卫视[4K]
 http://192.168.1.1:4022/rtp/239.3.1.28:2000
+#EXTINF:-1 tvg-id="36" tvg-name="辽宁卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/liaoning.png" group-title="卫视;4K",辽宁卫视[4K]
+http://192.168.1.1:4022/rtp/239.3.1.171:3008
 #EXTINF:-1 tvg-id="38" tvg-name="山东卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/shandong.png" group-title="卫视;4K",山东卫视[4K]
 http://192.168.1.1:4022/rtp/239.3.1.144:3005
+#EXTINF:-1 tvg-id="39" tvg-name="天津卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/tianjin.png" group-title="卫视;4K",天津卫视[4K]
+http://192.168.1.1:4022/rtp/239.3.1.178:3011
+#EXTINF:-1 tvg-id="40" tvg-name="重庆卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/chongqing.png" group-title="卫视;4K",重庆卫视[4K]
+http://192.168.1.1:4022/rtp/239.3.1.177:3009
+#EXTINF:-1 tvg-id="44" tvg-name="贵州卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/guizhou.png" group-title="卫视;4K",贵州卫视[4K]
+http://192.168.1.1:4022/rtp/239.3.1.170:3007
+#EXTINF:-1 tvg-id="50" tvg-name="江西卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png" group-title="卫视;4K",江西卫视[4K]
+http://192.168.1.1:4022/rtp/239.3.1.176:3010
 #EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="卫视;4K",四川卫视[4K]
 http://192.168.1.1:4022/rtp/239.3.1.131:3001
 
